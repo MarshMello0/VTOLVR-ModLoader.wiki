@@ -15,7 +15,7 @@ Press "Browse..." at the bottom and then you need to navigate to where VTOL VR i
 
     VTOL VR\VTOLVR_Data\Managed
 
-For this example, we just need, "UnityEngine.dll", but for other mods, you make later down the line, you might need more references from here.
+For this example, we just need, "UnityEngine.dll" and "UnityEngine.IMGUIModule.dll", but for other mods, you make later down the line, you might need more references from here.
 Now we just need to say that we are using this .dll file in this script with using at the top.
 ```cs
 using System;
